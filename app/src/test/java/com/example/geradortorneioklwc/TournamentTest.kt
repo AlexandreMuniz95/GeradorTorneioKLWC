@@ -1,7 +1,5 @@
 package com.example.geradortorneioklwc
 
-import com.example.geradortorneioklwc.model.Match
-import com.example.geradortorneioklwc.model.StatusTorneio
 import com.example.geradortorneioklwc.model.Team
 import com.example.geradortorneioklwc.model.Tournament
 import org.junit.Test
